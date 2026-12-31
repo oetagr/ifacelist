@@ -41,8 +41,9 @@ cell. Interfaces without addresses print a single dash.
 | --up-only | false | skip interfaces whose link state is down |
 | -h, --help | | print the flag summary |
 
-Exit code 0 means the table was written, including the empty case; exit
-code 1 means the host interface table could not be read.
+Exit code 0 means the table was written; exit code 1 means the host
+interface table could not be read. A run where --up-only filters every
+interface still prints the header and exits 0.
 
 ## Output format
 
